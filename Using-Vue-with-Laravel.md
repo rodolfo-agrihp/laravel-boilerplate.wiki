@@ -20,11 +20,16 @@ At this point, I only explored the UI, so I hard-coded the data.
 
 # Pass data from Laravel to Vue
 
-To read:
+## Use a global window object
 
+Implemented a toy example as follows:
+https://github.com/rodolfo-agrihp/laravel-boilerplate/compare/c2956aa...7446075
+
+### References
+
+* https://zaengle.com/blog/layers-of-a-laravel-vue-application
 * https://medium.com/@m_ramsden/passing-data-from-laravel-to-vue-98b9d2a4bd23
 * https://dev.to/aschmelyun/four-ways-to-pass-data-from-laravel-to-vue-5d8m
-* https://zaengle.com/blog/layers-of-a-laravel-vue-application
 
 As an [SO comment](https://stackoverflow.com/questions/51366437/best-practice-to-pass-data-from-laravel-to-vue-component) sums up,
 what is the vision?
